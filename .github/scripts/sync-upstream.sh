@@ -20,6 +20,7 @@ if [ -f .github/scripts/make-openai-marketplace.sh ]; then
 fi
 git add -u
 git add .claude-plugin
+bash .github/scripts/set-version.sh .
 
 npx -y @anthropic-ai/claude-code@latest plugin validate .
 
